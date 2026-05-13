@@ -4,7 +4,7 @@ import joblib
 from xgboost import XGBRegressor
 
 # Load model
-model = joblib.load("kpop_sales_project/xgb_pipeline.pkl")
+model = joblib.load("xgb_pipeline.pkl")
 
 # Title
 st.title("🌸 K-Pop Album Sales Predictor")
