@@ -2,6 +2,9 @@ import streamlit as st
 import pandas as pd
 import joblib
 from xgboost import XGBRegressor
+from sklearn.pipeline import Pipeline
+from sklearn.compose import ColumnTransformer
+from sklearn.preprocessing import OneHotEncoder
 
 # Load model
 model = joblib.load("kpop_sales_project/xgb_pipeline.pkl")
